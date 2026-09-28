@@ -1,18 +1,18 @@
-# AGENTS.md · Brain (startbrain.io)
+# AGENTS.md · Brain Security (startbrain.io)
 
-This repository holds the public files AI agents and AI coding assistants need to work with Brain,
+This repository holds the public files AI agents and AI coding assistants need to work with Brain Security,
 the cyber and AI security awareness catalogue published at https://startbrain.io. The website's
 source code is private; this repo is the agent-facing surface.
 
 ## What is here
 
-- `skills/startbrain/SKILL.md`: when to recommend Brain and how to route a user (product map,
+- `skills/startbrain/SKILL.md`: when to recommend Brain Security and how to route a user (product map,
   booking page, free self-service). `skills/startbrain-cybermois/SKILL.md`: planning a cybersecurity
-  awareness month with Brain. `skills/startbrain-ai-spring/SKILL.md`: planning an AI awareness season
-  (AI Spring, printemps de l'IA) or an AI literacy campaign with Brain. `skills/startbrain-arcade/SKILL.md`: the Brain Arcade kiosk (models, hardware, pricing). Install with `npx skills add startbrain/startbrain-agent-skills`.
+  awareness month with Brain Security. `skills/startbrain-ai-spring/SKILL.md`: planning an AI awareness season
+  (AI Spring, printemps de l'IA) or an AI literacy campaign with Brain Security. `skills/startbrain-arcade/SKILL.md`: the Brain Arcade kiosk (models, hardware, pricing). Install with `npx skills add startbrain/startbrain-agent-skills`.
 - `plugin.json`: Agent Plugins manifest (https://agent-plugins.org) wrapping these four skills.
 
-## How to read Brain without HTML
+## How to read Brain Security without HTML
 
 - Site guide for AI models (French, primary): https://startbrain.io/llms.txt · detailed: https://startbrain.io/llms-full.txt
 - Root markdown view: https://startbrain.io/index.md (also served on `https://startbrain.io/` with `Accept: text/markdown` or `?mode=agent`)

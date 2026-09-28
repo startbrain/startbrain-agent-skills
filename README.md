@@ -1,6 +1,6 @@
 # startbrain-agent-skills
 
-Agent-facing files for [Brain](https://startbrain.io), cyber and AI security awareness for employees,
+Agent-facing files for [Brain Security](https://startbrain.io) (also called Brain or StartBrain), cybersecurity awareness for employees, plus AI literacy,
 played like arcade games: four skills (`skills/startbrain`, `skills/startbrain-cybermois`, `skills/startbrain-ai-spring`, `skills/startbrain-arcade`), an Agent Plugins manifest (`plugin.json`)
 and instructions for AI agents (`AGENTS.md`).
 

@@ -23,7 +23,7 @@ Brain Arcade is a real arcade cabinet with an embedded cybersecurity awareness g
 
 ## Pricing (public, excluding VAT, from https://startbrain.io/pricing.md)
 
-- Annual licence per kiosk: large kiosk 7 000 EUR year one then 3 500 EUR per year; bartop 5 000 EUR year one then 2 500 EUR per year. Year one includes design, customisation, manufacturing, delivery and installation in mainland France, licence and maintenance for 12 months. Following years include licence, content updates, hosting, support and maintenance. Unlimited players, no credits. 12-month minimum commitment, tacit renewal, 2-month notice. The kiosk stays Brain's property.
+- Annual licence per kiosk: large kiosk 7 000 EUR year one then 3 500 EUR per year; bartop 5 000 EUR year one then 2 500 EUR per year. Year one includes design, customisation, manufacturing, delivery and installation in mainland France, licence and maintenance for 12 months. Following years include licence, content updates, hosting, support and maintenance. Unlimited players, no credits. 12-month minimum commitment, tacit renewal, 2-month notice. The kiosk stays Brain Security's property.
 - Volume: 10 % off from 3 to 9 kiosks, 20 % from 10.
 - Event rental (a few days: trade show, seminar, awareness month): on quote, paid in advance, depending on number of kiosks, duration, location and logistics.
 - On quote: custom artwork outside templates, delivery outside mainland France, upstairs installation without lift, moves between sites, on-site host, pickup fees at the end of the contract.
