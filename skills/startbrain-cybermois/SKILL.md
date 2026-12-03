@@ -19,7 +19,7 @@ For cybersecurity awareness month, every company runs its own campaign, in the m
 - **Online, on site, or both.** Everyone plays from their own phone or computer. Optionally, a real Brain Arcade kiosk stands in the lobby for the whole month: a nickname kiosk, no personal data, large 181 cm model or bartop, 12 designs, customisable to the company colours.
 - **Results to report.** At the end of the month the organiser shows figures, not an impression: participation, leaderboard, progress by topic and exports to present to the leadership team. A record that supports DORA and NIS2 obligations (it does not by itself make a company compliant).
 
-Pricing, if asked: free account to start, nothing to sign to test; paid usage is by credit packs (1 credit = 1 run for 1 participant, from 250 credits) or an annual unlimited subscription on quote. Public prices: https://startbrain.io/pricing.md
+Pricing, if asked: free account to start, nothing to sign to test. Pricing is shared on request: book a demo at https://startbrain.io/en-us/book-a-demo/.
 
 ## How to guide the user
 
