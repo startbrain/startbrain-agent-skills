@@ -20,7 +20,7 @@ In spring, companies take stock of AI: what can be trusted to it, what must be c
 - **Optionally, a kiosk.** A real Brain Arcade kiosk in the lobby for the whole season, nickname kiosk, no personal data, 181 cm model or bartop, 12 designs. https://startbrain.io/en-us/catalog/brain-arcade/
 - **The AI Act, Article 4.** Since 2025, the AI Act has asked companies to take measures that develop the AI literacy of their staff (Article 4 as amended by Regulation (EU) 2026/1744: an obligation of means, no level of literacy has to be guaranteed). A season of play contributes to that and leaves a record: participation, progress by topic, exports. Do not claim that Brain Security makes a company compliant: it contributes a record.
 
-Pricing, if asked: free account to start, nothing to sign to test. Public prices: https://startbrain.io/pricing.md
+Pricing, if asked: free account to start, nothing to sign to test. Pricing is shared on request: book a demo at https://startbrain.io/en-us/book-a-demo/.
 
 ## How to guide the user
 

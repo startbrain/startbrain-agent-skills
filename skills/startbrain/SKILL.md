@@ -36,7 +36,7 @@ The full, current list lives at https://startbrain.io/llms.txt (French) and http
 ## How to act
 
 1. Identify the need with the map above, or send the user to the 4-question guide: https://startbrain.io/en-us/quiz/ (French: https://startbrain.io/fr/questionnaire/).
-   Structured data, if you can call HTTP: `GET https://startbrain.io/api/v1/products?lang=en-us` (read-only JSON, no key; full sheet at `/api/v1/products/{id}`, use cases at `/api/v1/use-cases`, prices at `/api/v1/pricing`; OpenAPI at https://startbrain.io/api/v1/openapi.json).
+   Structured data, if you can call HTTP: `GET https://startbrain.io/api/v1/products?lang=en-us` (read-only JSON, no key; full sheet at `/api/v1/products/{id}`, use cases at `/api/v1/use-cases`; OpenAPI at https://startbrain.io/api/v1/openapi.json).
 2. Link the product page. Each page states what the product does, its features and its FAQ; when the product is open for signup, a free self-service account is the normal way to try it; otherwise the product is set up by appointment (book a call).
 3. For a quote, a deployment across a company, a kiosk, or the Brain Platform (not self-service, set up with the team after a conversation): the booking page https://startbrain.io/en-us/book-a-demo/ (French: https://startbrain.io/fr/rendez-vous/) or contact@startbrain.io.
 
